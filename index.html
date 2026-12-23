@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manas Jain | Academic & Engineering Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#1e3a5f',
+                            900: '#0f2540',
+                            950: '#0a192f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-navy-800 selection:text-white">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-navy-900 text-white flex items-center justify-center font-bold text-sm tracking-wide">
+                    MJ
+                </div>
+                <div>
+                    <span class="font-semibold text-navy-900 text-base block leading-tight">Manas Jain</span>
+                    <span class="text-xs text-slate-500 block leading-tight">B.Tech CSE Undergraduate</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+                <a href="#research" class="hover:text-navy-900 transition-colors">Projects & Skills</a>
+                <a href="#teaching" class="hover:text-navy-900 transition-colors">Coursework & Education</a>
+                <a href="#contributions" class="hover:text-navy-900 transition-colors">Certifications & Training</a>
+            </nav>
+
+            <!-- Consultation CTA -->
+            <button onclick="openModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm font-medium shadow-sm transition-all active:scale-95">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <span>Request Consultation</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero / Profile Section -->
+    <section class="bg-navy-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+            <div class="flex flex-col md:flex-row items-start md:items-center gap-8">
+                <div class="shrink-0">
+                    <img 
+                        src="https://placehold.co/180x180/1e3a5f/ffffff?text=Manas+Jain" 
+                        alt="Manas Jain Portrait"
+                        onerror="this.src='https://placehold.co/180x180/334e68/ffffff?text=MJ'"
+                        class="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl border-4 border-navy-700/70 shadow-lg object-cover"
+                    >
+                </div>
+                <div class="flex-1">
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-navy-800 text-navy-100 text-xs font-medium mb-4 border border-navy-700">
+                        <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+                        <span>Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-2">
+                        Manas Jain
+                    </h1>
+                    <p class="text-navy-200 font-medium text-sm sm:text-base mb-4">
+                        Third-Year B.Tech Computer Science &amp; Engineering Undergraduate &bull; Class of 2028
+                    </p>
+                    <p class="text-navy-100 text-base sm:text-lg max-w-2xl leading-relaxed mb-6">
+                        Developing a strong foundation in programming, data structures and algorithms, computer networks, and core computer science concepts. Interested in software engineering internships and applying problem-solving skills to practical projects while continuing to learn and grow.
+                    </p>
+                    <!-- Quick Contact Links -->
+                    <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-navy-200 mb-6">
+                        <a href="tel:+918797610430" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4"></i> +91 8797610430
+                        </a>
+                        <a href="mailto:manasjain0811@gmail.com" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                            <i data-lucide="mail" class="w-4 h-4"></i> manasjain0811@gmail.com
+                        </a>
+                        <a href="https://linkedin.com/in/manas-jain-551277333" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                            <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn Profile
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="openModal()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-navy-900 hover:bg-slate-100 font-semibold text-sm shadow transition-all active:scale-95">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            Request Consultation
+                        </button>
+                        <a href="#research" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-navy-800 hover:bg-navy-700 text-white border border-navy-700 font-medium text-sm transition-colors">
+                            <i data-lucide="folder-git-2" class="w-4 h-4"></i>
+                            View Academic Projects
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Metrics Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 pt-8 border-t border-navy-800">
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">9.27<span class="text-base font-normal text-navy-300">/10</span></p>
+                    <p class="text-xs sm:text-sm text-navy-200 mt-1">Current CGPA</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">2028</p>
+                    <p class="text-xs sm:text-sm text-navy-200 mt-1">Expected Graduation</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">2</p>
+                    <p class="text-xs sm:text-sm text-navy-200 mt-1">Featured Academic Projects</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">2</p>
+                    <p class="text-xs sm:text-sm text-navy-200 mt-1">Certifications (1 Completed)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16">
+
+        <!-- SECTION 1: Academic Projects & Technical Skills -->
+        <section id="research" class="scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-slate-200">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-navy-600">Section 01</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Academic Projects &amp; Technical Skills</h2>
+                </div>
+                <!-- Filter Pills -->
+                <div class="flex flex-wrap gap-2" id="pubFilters">
+                    <button data-filter="all" class="pub-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-navy-900 text-white transition-colors">All</button>
+                    <button data-filter="project" class="pub-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors">Projects</button>
+                    <button data-filter="skills" class="pub-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors">Technical Skills</button>
+                </div>
+            </div>
+
+            <div class="grid gap-5">
+                <!-- Project Card 1 -->
+                <article class="pub-card bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow" data-category="project">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-navy-50 text-navy-800 border border-navy-100">Academic Project</span>
+                        <span class="text-xs font-medium text-slate-500">AI &amp; Career Tech</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-navy-900 mb-2">
+                        AI-Powered Resume and Job Matching Platform
+                    </h3>
+                    <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                        A platform designed to compare a student's resume with a job description, identifying matching skills and highlighting missing requirements.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">PDF Resume Parsing</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Job-Description Matching</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Skill-Gap Analysis</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Application Tracking</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Role Dashboard</span>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="pub-card bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow" data-category="project">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-navy-50 text-navy-800 border border-navy-100">Academic Project</span>
+                        <span class="text-xs font-medium text-slate-500">FinTech &amp; Analytics</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-navy-900 mb-2">
+                        Smart Personal Finance and Budgeting Application
+                    </h3>
+                    <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                        A personal finance manager that helps users understand their cash flow and actively control expenses through structured tracking and forecasting.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Income &amp; Expense Categorization</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Monthly Budgets</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Recurring Payments</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Savings Goals</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Spending Forecasts</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">CSV Import &amp; Alerts</span>
+                    </div>
+                </article>
+
+                <!-- Technical Skills Card -->
+                <article class="pub-card bg-white rounded-xl border border-slate-200 p-6 shadow-sm" data-category="skills">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200">Technical Skills</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">Programming</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-900 text-sm font-medium border border-navy-100">C</span>
+                                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-900 text-sm font-medium border border-navy-100">C++</span>
+                                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-900 text-sm font-medium border border-navy-100">Java</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">Core CS</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Data Structures &amp; Algorithms, Object-Oriented Programming, Operating Systems, DBMS, Computer Networks
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">Tools &amp; Environment</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Linux Terminal</span>
+                                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Visual Studio Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Education & Relevant Coursework -->
+        <section id="teaching" class="scroll-mt-24">
+            <div class="mb-8 pb-4 border-b border-slate-200">
+                <span class="text-xs font-semibold uppercase tracking-wider text-navy-600">Section 02</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Education &amp; Relevant Coursework</h2>
+                <p class="text-sm text-slate-600 mt-2">
+                    Strong academic foundation in Computer Science and Engineering with consistent high performance.
+                </p>
+            </div>
+
+            <!-- Education Card -->
+            <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold text-navy-800 bg-navy-50 px-2.5 py-1 rounded-md">2024 – 2028 (Expected)</span>
+                    <h3 class="text-xl font-bold text-navy-900 mt-3">B.Tech, Computer Science and Engineering</h3>
+                    <p class="text-sm text-slate-600 mt-1">Kalinga Institute of Industrial Technology (KIIT) &bull; Bhubaneswar, Odisha</p>
+                </div>
+                <div class="sm:text-right shrink-0">
+                    <div class="text-3xl font-bold text-navy-900">9.27<span class="text-base font-medium text-slate-500">/10</span></div>
+                    <p class="text-xs font-medium text-slate-500 uppercase tracking-wide">CGPA (Third Year)</p>
+                </div>
+            </div>
+
+            <!-- Coursework Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="binary" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">Data Structures &amp; Algorithms</h4>
+                </div>
+
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="network" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">Computer Networks</h4>
+                </div>
+
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="cpu" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">Operating Systems</h4>
+                </div>
+
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="database" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">DBMS</h4>
+                </div>
+
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="boxes" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">Object-Oriented Programming</h4>
+                </div>
+
+                <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="git-branch" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-semibold text-navy-900 text-sm">Software Engineering</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Certifications & Training -->
+        <section id="contributions" class="scroll-mt-24">
+            <div class="mb-8 pb-4 border-b border-slate-200">
+                <span class="text-xs font-semibold uppercase tracking-wider text-navy-600">Section 03</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Certifications &amp; Training</h2>
+                <p class="text-sm text-slate-600 mt-2">
+                    Specialized training in cybersecurity, financial systems compliance, and network security.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Certification 1 -->
+                <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm flex gap-4">
+                    <div class="w-11 h-11 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-navy-900 mb-1">
+                            Introduction to Cybersecurity Risk and Compliance in Financial System
+                        </h3>
+                        <p class="text-sm text-slate-600">GIFT International FinTech Institute</p>
+                        <span class="inline-flex items-center gap-1 mt-3 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 border border-emerald-200">
+                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                            2026 (Completed)
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm flex gap-4">
+                    <div class="w-11 h-11 rounded-lg bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                        <i data-lucide="lock" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-navy-900 mb-1">
+                            Fortinet NSE Certification Training
+                        </h3>
+                        <p class="text-sm text-slate-600">ZYVUKA in collaboration with Kareer School</p>
+                        <span class="inline-flex items-center mt-3 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-50 text-amber-800 border border-amber-200">
+                            2026 (Ongoing)
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA Band -->
+        <section class="bg-slate-200/70 rounded-2xl p-8 sm:p-10 text-center border border-slate-300/60">
+            <h2 class="text-2xl font-bold text-navy-900 mb-2">Open to Software Engineering Internships &amp; Collaborations</h2>
+            <p class="text-slate-600 max-w-xl mx-auto text-sm sm:text-base mb-6">
+                Connect with me for internship opportunities, project collaborations, or technical discussions.
+            </p>
+            <button onclick="openModal()" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm shadow-md transition-all active:scale-95">
+                <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                Request Consultation
+            </button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 py-8 border-t border-navy-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <p>&copy; 2026 Manas Jain. Academic &amp; Engineering Portfolio.</p>
+            <div class="flex items-center gap-6">
+                <a href="#research" class="hover:text-white transition-colors">Projects &amp; Skills</a>
+                <a href="#teaching" class="hover:text-white transition-colors">Education</a>
+                <a href="#contributions" class="hover:text-white transition-colors">Certifications</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Consultation Modal -->
+    <div id="consultationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/60 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-md overflow-hidden transform transition-all">
+            <div class="bg-navy-900 px-6 py-4 flex items-center justify-between text-white">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-5 h-5 text-navy-200"></i>
+                    <h3 class="font-semibold text-base">Request Consultation with Manas Jain</h3>
+                </div>
+                <button onclick="closeModal()" class="text-navy-200 hover:text-white transition-colors p-1 rounded-lg">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Form -->
+            <form id="consultationForm" onsubmit="handleConsultationSubmit(event)" class="p-6 space-y-4">
+                <div>
+                    <label for="fullName" class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                    <input type="text" id="fullName" required placeholder="e.g., Recruiter / Collaborator Name" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-navy-800">
+                </div>
+                <div>
+                    <label for="email" class="block text-xs font-semibold text-slate-700 mb-1">Email Address *</label>
+                    <input type="email" id="email" required placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-navy-800">
+                </div>
+                <div>
+                    <label for="topic" class="block text-xs font-semibold text-slate-700 mb-1">Topic *</label>
+                    <select id="topic" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-navy-800">
+                        <option value="Software Engineering Internship">Software Engineering Internship</option>
+                        <option value="Project Collaboration">Project Collaboration</option>
+                        <option value="Technical Discussion">Technical Discussion</option>
+                        <option value="Other Inquiry">Other Inquiry</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message" class="block text-xs font-semibold text-slate-700 mb-1">Brief Message *</label>
+                    <textarea id="message" rows="3" required placeholder="Share a brief overview of the opportunity or topic..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800 focus:border-navy-800 resize-none"></textarea>
+                </div>
+                <div class="pt-2 flex items-center justify-end gap-3">
+                    <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100 transition-colors">
+                        Cancel
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold shadow-sm transition-all active:scale-95">
+                        Send Request
+                    </button>
+                </div>
+            </form>
+
+            <!-- Confirmation Message (Hidden Initially) -->
+            <div id="confirmationView" class="hidden p-8 text-center">
+                <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="check" class="w-6 h-6"></i>
+                </div>
+                <h4 class="text-lg font-bold text-navy-900 mb-1">Request Sent</h4>
+                <p class="text-sm text-slate-600 mb-6" id="confirmationText">
+                    Thank you! Your inquiry has been recorded.
+                </p>
+                <button onclick="closeModal()" class="px-5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition-colors">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Filter Logic
+        const filterButtons = document.querySelectorAll('.pub-filter-btn');
+        const pubCards = document.querySelectorAll('.pub-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.getAttribute('data-filter');
+
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-navy-900', 'text-white');
+                    btn.classList.add('bg-slate-200', 'text-slate-700', 'hover:bg-slate-300');
+                });
+                button.classList.add('bg-navy-900', 'text-white');
+                button.classList.remove('bg-slate-200', 'text-slate-700', 'hover:bg-slate-300');
+
+                pubCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('consultationModal');
+        const form = document.getElementById('consultationForm');
+        const confirmationView = document.getElementById('confirmationView');
+        const confirmationText = document.getElementById('confirmationText');
+
+        function openModal() {
+            form.classList.remove('hidden');
+            confirmationView.classList.add('hidden');
+            form.reset();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        function handleConsultationSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('fullName').value.trim();
+            const topic = document.getElementById('topic').value;
+
+            confirmationText.textContent = `Thank you, ${name}. Your consultation request regarding "${topic}" has been recorded for Manas Jain.`;
+            form.classList.add('hidden');
+            confirmationView.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
