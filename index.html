@@ -21,6 +21,8 @@
       --green-text: #166534;
       --amber-bg: #fef3c7;
       --amber-text: #92400e;
+      --blue-bg: #dbeafe;
+      --blue-text: #1e40af;
     }
 
     * {
@@ -51,7 +53,7 @@
     }
 
     .nav-inner {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0.9rem 1.5rem;
       display: flex;
@@ -72,7 +74,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.4rem;
+      gap: 1.3rem;
       flex-wrap: wrap;
     }
 
@@ -128,7 +130,7 @@
     }
 
     .hero-inner {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -138,7 +140,7 @@
     }
 
     .hero-text {
-      flex: 1 1 520px;
+      flex: 1 1 560px;
     }
 
     .hero-tag {
@@ -158,27 +160,27 @@
       font-size: 2.5rem;
       font-weight: 800;
       line-height: 1.15;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .hero .subtitle {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: #cbd5e1;
       margin-bottom: 1rem;
       font-weight: 500;
     }
 
     .hero .bio {
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: #e2e8f0;
-      max-width: 600px;
+      max-width: 650px;
       margin-bottom: 1.5rem;
     }
 
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem 1.5rem;
+      gap: 0.75rem 1.4rem;
       font-size: 0.9rem;
       color: #cbd5e1;
       margin-bottom: 1.75rem;
@@ -202,14 +204,14 @@
       object-fit: cover;
       object-position: center top;
       border-radius: 50%;
-      border: 4px solid rgba(255, 255, 255, 0.85);
+      border: 4px solid rgba(255, 255, 255, 0.88);
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
       background-color: var(--navy-800);
     }
 
     /* Metrics Strip */
     .metrics {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: -1.6rem auto 0;
       padding: 0 1.5rem;
       position: relative;
@@ -227,7 +229,7 @@
     }
 
     .metric-item {
-      padding: 1.25rem 1rem;
+      padding: 1.2rem 1rem;
       text-align: center;
       border-right: 1px solid var(--slate-200);
     }
@@ -237,13 +239,13 @@
     }
 
     .metric-value {
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: 800;
       color: var(--navy-900);
     }
 
     .metric-label {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--slate-500);
       margin-top: 0.2rem;
       text-transform: uppercase;
@@ -252,7 +254,7 @@
 
     /* Main Content */
     main {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 3rem 1.5rem 4rem;
     }
@@ -285,7 +287,7 @@
 
     .card-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.25rem;
     }
 
@@ -302,13 +304,14 @@
     }
 
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--navy-900);
       font-weight: 700;
+      line-height: 1.35;
     }
 
     .card p, .card li {
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       color: var(--slate-700);
     }
 
@@ -320,15 +323,15 @@
     }
 
     .card-meta {
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--slate-500);
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .pill-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.45rem;
       margin-top: 0.25rem;
     }
 
@@ -336,18 +339,25 @@
       background-color: var(--slate-100);
       color: var(--navy-800);
       border: 1px solid var(--slate-200);
-      padding: 0.28rem 0.7rem;
+      padding: 0.26rem 0.68rem;
       border-radius: 5px;
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       font-weight: 600;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
     }
 
     .badge {
       display: inline-block;
       width: fit-content;
-      padding: 0.22rem 0.65rem;
+      padding: 0.2rem 0.62rem;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
     }
 
@@ -359,6 +369,35 @@
     .badge-ongoing {
       background-color: var(--amber-bg);
       color: var(--amber-text);
+    }
+
+    .badge-info {
+      background-color: var(--blue-bg);
+      color: var(--blue-text);
+    }
+
+    /* Education Timeline List */
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .edu-item {
+      border-left: 3px solid var(--navy-accent);
+      padding-left: 0.9rem;
+    }
+
+    .edu-item strong {
+      display: block;
+      color: var(--navy-900);
+      font-size: 0.95rem;
+    }
+
+    .edu-item span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--slate-500);
     }
 
     /* Footer */
@@ -489,7 +528,7 @@
       <a href="#" class="brand">Manas Jain</a>
       <nav class="nav-links">
         <a href="#research">Research &amp; Projects</a>
-        <a href="#teaching">Coursework &amp; Skills</a>
+        <a href="#teaching">Education &amp; Skills</a>
         <a href="#contributions">Certifications &amp; Contributions</a>
         <button class="btn-primary" onclick="openModal()">Request Consultation</button>
       </nav>
@@ -500,16 +539,17 @@
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-text">
-        <span class="hero-tag">B.Tech CSE · Class of 2028 · KIIT Bhubaneswar</span>
+        <span class="hero-tag">B.Tech CSE · Third-Year Undergraduate · KIIT</span>
         <h1>Manas Jain</h1>
-        <p class="subtitle">Third-Year Computer Science &amp; Engineering Undergraduate</p>
+        <p class="subtitle">Computer Science &amp; Engineering | Data Analytics &amp; Financial Cybersecurity</p>
         <p class="bio">
-          Developing a strong foundation in programming, data structures and algorithms, computer networks, and applied data analysis. Focused on building practical software and data-driven solutions across engineering, analytics, and high-ownership roles.
+          Third-year B.Tech Computer Science &amp; Engineering undergraduate at KIIT (CGPA: 9.27/10) with strong foundations in C, C++, Java, and core CS fundamentals. Hands-on experience in data annotation, time-series feature engineering, and building practical software across personal finance, workflow automation, and financial cybersecurity—including an ongoing B.Tech project on user-side money-mule detection and bank account-freeze prevention. Certified in Financial Systems Cybersecurity, Risk &amp; Compliance (GIFT IFI) and currently pursuing Fortinet NSE 3 &amp; 4. Seeking software engineering or data/analytics internships to solve real-world problems at scale.
         </p>
         <div class="hero-meta">
           <span>Email: <a href="mailto:manasjain0811@gmail.com">manasjain0811@gmail.com</a></span>
           <span>Phone: +91 8797610430</span>
-          <span><a href="https://linkedin.com/in/manas-jain-551277333" target="_blank" rel="noopener">LinkedIn Profile</a></span>
+          <span><a href="https://linkedin.com/in/manas-jain-551277333" target="_blank" rel="noopener">LinkedIn</a></span>
+          <span><a href="https://github.com/jmanas0811" target="_blank" rel="noopener">GitHub</a></span>
         </div>
         <button class="btn-primary" onclick="openModal()">Request Consultation</button>
       </div>
@@ -527,16 +567,16 @@
         <div class="metric-label">Current CGPA</div>
       </div>
       <div class="metric-item">
-        <div class="metric-value">2028</div>
-        <div class="metric-label">Expected Graduation</div>
+        <div class="metric-value">6</div>
+        <div class="metric-label">Academic Projects</div>
       </div>
       <div class="metric-item">
         <div class="metric-value">4</div>
-        <div class="metric-label">Applied Projects</div>
+        <div class="metric-label">Certifications &amp; Training</div>
       </div>
       <div class="metric-item">
-        <div class="metric-value">1 Completed</div>
-        <div class="metric-label">FinTech Risk Certification</div>
+        <div class="metric-value">2028</div>
+        <div class="metric-label">Expected Graduation</div>
       </div>
     </div>
   </div>
@@ -544,59 +584,113 @@
   <!-- Main Content -->
   <main>
 
-    <!-- Section 1: Research and Publications / Applied Projects -->
+    <!-- Section 1: Research and Publications / Academic Projects -->
     <section id="research" class="portfolio-section">
       <div class="section-header">
         <h2>1. Research, Projects &amp; Publications</h2>
-        <span>Applied engineering, data analysis, and ongoing research</span>
+        <span>Applied software engineering, analytics, and ongoing B.Tech research</span>
       </div>
       <div class="card-grid">
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-info">B.Tech Project</span>
+            <span class="badge badge-ongoing">In Progress</span>
+          </div>
+          <h3>Bank Account-Freeze Prevention &amp; Early-Warning System</h3>
+          <p class="card-meta">Python · Machine Learning · SHAP</p>
+          <ul>
+            <li>Designing a user-side early-warning system that monitors personal transaction history and counterparty details to flag suspicious or money-mule patterns before or after transfers, preventing unexpected account freezes or lien-marks.</li>
+            <li>Architecting a hybrid ML pipeline combining behavioral feature engineering (rolling transaction velocity, rapid pass-throughs, structuring near ₹50,000), Isolation Forest anomaly detection, LightGBM/XGBoost risk scoring, and SHAP-powered Green/Amber/Red plain-English alerts.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-ongoing">Ongoing</span>
+          </div>
+          <h3>Multi-Asset Portfolio XIRR &amp; Gold Lease Yield Tracker</h3>
+          <p class="card-meta">Python · SQL</p>
+          <ul>
+            <li>Built a financial analytics engine processing multi-year mutual fund transaction logs and digital/leased gold records to compute exact XIRR, FIFO realized/unrealized gains, and weighted-average holding periods.</li>
+            <li>Implemented STCG vs. LTCG classification buckets and benchmarked leased gold annualized yield against spot price appreciation.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-ongoing">Ongoing</span>
+          </div>
+          <h3>Precious Metals Spread &amp; Volatility Analytics Tool</h3>
+          <p class="card-meta">C · Python</p>
+          <ul>
+            <li>Combined a 2016–2026 historical silver OHLCV dataset with a 2023–2026 gold transaction log to compute the Gold-to-Silver Ratio, rolling 30/90-day SMAs, and volatility regimes.</li>
+            <li>Built an entry-efficiency analyzer evaluating purchase timing against moving averages and flagging abnormal market swings.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Agri-Retail Product Catalog Deduplication &amp; Price Lookup API</h3>
+          <p class="card-meta">SQL · Excel</p>
+          <ul>
+            <li>Engineered an entity-resolution pipeline over a 160+ SKU agricultural retail catalog to merge duplicate product spellings using edit-distance matching and normalize inconsistent pack sizes (g/kg, ml/L).</li>
+            <li>Built a searchable unit-pricing lookup tool comparing normalized cost per liter or kilogram across competing product variants.</li>
+          </ul>
+        </article>
+
         <article class="card">
           <h3>AI-Powered Resume and Job Matching Platform</h3>
-          <p class="card-meta">Software Engineering · NLP &amp; Matching Workflow</p>
-          <p>Compares student resumes against job descriptions to surface matching skills and missing requirements.</p>
+          <p class="card-meta">Software Engineering · Workflow Automation</p>
+          <p>Platform comparing a student's resume with a job description to identify matching skills and missing requirements.</p>
           <ul>
-            <li>PDF resume parsing and automated job-description matching</li>
-            <li>Skill-gap analysis and job application tracking</li>
-            <li>Dashboard displaying suitable target roles</li>
+            <li>Features: PDF resume parsing, job-description matching, skill-gap analysis, job application tracking, and a dashboard showing suitable roles.</li>
           </ul>
         </article>
 
         <article class="card">
           <h3>Smart Personal Finance and Budgeting Application</h3>
-          <p class="card-meta">Data Analytics · Full-Stack Application</p>
-          <p>Personal finance manager designed to help users monitor cash flow and control monthly expenses.</p>
+          <p class="card-meta">Personal Finance · Data Processing</p>
+          <p>Personal finance manager helping users understand cash flow and control monthly expenses.</p>
           <ul>
-            <li>Income and expense categorization with CSV import</li>
-            <li>Monthly budgets, recurring payments, and savings goals</li>
-            <li>Spending forecasts and automated budget alerts</li>
+            <li>Features: Income and expense categorization, monthly budgets, recurring payments, savings goals, spending forecasts, CSV import, and budget alerts.</li>
           </ul>
         </article>
 
-        <article class="card">
-          <h3>Silver Price Forecasting — Data Annotation &amp; Feature Engineering</h3>
-          <p class="card-meta">Time-Series Data Processing · C (VS Code)</p>
-          <p>Processed and engineered features for a silver price forecasting dataset using only prior historical data, preparing structured inputs for predictive modeling.</p>
-        </article>
-
-        <article class="card">
-          <h3>Suspicious Financial Transaction Detection</h3>
-          <span class="badge badge-ongoing">In Progress</span>
-          <p>Designing and implementing a machine learning model to detect anomalous and suspicious financial transactions, bridging data analytics with financial risk and compliance.</p>
-        </article>
       </div>
     </section>
 
-    <!-- Section 2: Teaching and Courses -->
+    <!-- Section 2: Teaching, Education, Coursework & Technical Skills -->
     <section id="teaching" class="portfolio-section">
       <div class="section-header">
-        <h2>2. Teaching, Coursework &amp; Technical Skills</h2>
-        <span>B.Tech CSE · Kalinga Institute of Industrial Technology</span>
+        <h2>2. Teaching, Courses &amp; Technical Skills</h2>
+        <span>Academic background, core CS coursework, and technical stack</span>
       </div>
       <div class="card-grid">
+
         <div class="card">
-          <h3>Relevant University Coursework</h3>
-          <p class="card-meta">KIIT, Bhubaneswar · Third Year (CGPA: 9.27 / 10)</p>
+          <h3>Education</h3>
+          <div class="edu-list">
+            <div class="edu-item">
+              <strong>B.Tech, Computer Science and Engineering</strong>
+              <span>Kalinga Institute of Industrial Technology, Bhubaneswar, Odisha</span>
+              <span>Third Year · Expected Graduation: 2028 · CGPA: 9.27 / 10</span>
+            </div>
+            <div class="edu-item">
+              <strong>Senior Secondary Education</strong>
+              <span>R.D. International School, Nangli Vihar, New Delhi</span>
+              <span>Completed · 2023–2024 · Grades: 83.4%</span>
+            </div>
+            <div class="edu-item">
+              <strong>Secondary Education</strong>
+              <span>Vidya Vihar Residential School, Purnia, Bihar</span>
+              <span>Completed · 2016–2022 · Grades: 96.7%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Relevant Coursework</h3>
+          <p class="card-meta">Core Computer Science Foundations</p>
           <div class="pill-list">
             <span class="pill">Data Structures &amp; Algorithms</span>
             <span class="pill">Computer Networks</span>
@@ -608,31 +702,29 @@
         </div>
 
         <div class="card">
-          <h3>Programming &amp; Development</h3>
-          <p class="card-meta">Core languages &amp; engineering tools</p>
+          <h3>Technical Skills</h3>
+          <p class="card-meta">Programming</p>
           <div class="pill-list">
             <span class="pill">C</span>
             <span class="pill">C++</span>
             <span class="pill">Java</span>
-            <span class="pill">Python</span>
             <span class="pill">HTML</span>
-            <span class="pill">Git / GitHub</span>
+            <span class="pill">CSS</span>
+          </div>
+          <p class="card-meta" style="margin-top: 0.45rem;">Data &amp; Analytics</p>
+          <div class="pill-list">
+            <span class="pill">Time Series Feature Engineering</span>
+            <span class="pill">Data Annotation</span>
+            <span class="pill">CSV Processing</span>
+            <span class="pill">Excel</span>
+          </div>
+          <p class="card-meta" style="margin-top: 0.45rem;">Tools &amp; Environment</p>
+          <div class="pill-list">
             <span class="pill">Linux Terminal</span>
-            <span class="pill">VS Code</span>
+            <span class="pill">Visual Studio Code</span>
           </div>
         </div>
 
-        <div class="card">
-          <h3>Data &amp; Analytical Foundations</h3>
-          <p class="card-meta">Structured analysis &amp; reporting</p>
-          <div class="pill-list">
-            <span class="pill">Microsoft Excel</span>
-            <span class="pill">CSV Data Processing</span>
-            <span class="pill">Feature Engineering</span>
-            <span class="pill">Workflow Automation</span>
-            <span class="pill">Risk &amp; Compliance Basics</span>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -640,29 +732,38 @@
     <section id="contributions" class="portfolio-section">
       <div class="section-header">
         <h2>3. Institutional Contributions &amp; Certifications</h2>
-        <span>Completed credentials, training, and ongoing programs</span>
+        <span>Verified training, cybersecurity credentials, and ongoing learning</span>
       </div>
       <div class="card-grid">
+
         <article class="card">
           <span class="badge badge-completed">✓ 2026 (Completed)</span>
           <h3>Introduction to Cybersecurity Risk and Compliance in Financial Systems</h3>
-          <p class="card-meta">GIFT International FinTech Institute (GIFT ifi)</p>
-          <p>Completed structured training covering cybersecurity risk governance, regulatory compliance frameworks, and security controls within modern financial systems.</p>
+          <p class="card-meta">GIFT International FinTech Institute (GIFT IFI)</p>
+          <p>Completed training in financial systems cybersecurity, risk management, and regulatory compliance frameworks.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-ongoing">2026 (Ongoing · NSE 1 &amp; 2 Completed)</span>
+          <h3>Fortinet NSE Certification Training</h3>
+          <p class="card-meta">ZYVUKA in collaboration with Kareer School</p>
+          <p>Completed NSE 1 &amp; 2 modules; currently pursuing Fortinet NSE 3 &amp; 4 covering network security and firewall architecture.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">2026</span>
+          <h3>Google AI Educator Series</h3>
+          <p class="card-meta">Gemini for Education</p>
+          <p>Hands-on exploration of generative AI workflows and applied productivity tools through the Gemini for Education series.</p>
         </article>
 
         <article class="card">
           <span class="badge badge-ongoing">2026 (Ongoing)</span>
-          <h3>Fortinet NSE Certification Training</h3>
-          <p class="card-meta">ZYVUKA in collaboration with Kareer School</p>
-          <p>Ongoing technical training focused on network security fundamentals and Next-Generation Firewall concepts.</p>
+          <h3>Complete Development DSA + Aptitude for Placement Prep</h3>
+          <p class="card-meta">Apna College</p>
+          <p>Ongoing structured preparation across full-stack development, data structures, algorithms, and quantitative aptitude.</p>
         </article>
 
-        <article class="card">
-          <span class="badge badge-completed">Active</span>
-          <h3>Academic &amp; Collaborative Engagement</h3>
-          <p class="card-meta">Kalinga Institute of Industrial Technology (KIIT)</p>
-          <p>Collaborating on applied CSE project workflows, structured technical problem solving, and interdisciplinary coursework across software engineering and financial analytics.</p>
-        </article>
       </div>
     </section>
 
@@ -673,7 +774,8 @@
     <p>&copy; 2026 Manas Jain · B.Tech CSE, Kalinga Institute of Industrial Technology (KIIT)</p>
     <p style="margin-top: 0.4rem;">
       <a href="mailto:manasjain0811@gmail.com">manasjain0811@gmail.com</a> ·
-      <a href="https://linkedin.com/in/manas-jain-551277333" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://linkedin.com/in/manas-jain-551277333" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/jmanas0811" target="_blank" rel="noopener">GitHub</a>
     </p>
   </footer>
 
@@ -741,3 +843,4 @@
   </script>
 </body>
 </html>
+```[cite: 6, 7]
